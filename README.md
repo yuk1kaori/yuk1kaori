@@ -27,7 +27,7 @@ I craft rhythm-driven edits, key-art visuals, and clean, fast, type-safe web int
 - 🎨 **Creative:** Rhythm editing, color grading, key-art & visual compositing
 - 💻 **Frontend:** Fast, responsive, type-safe web experiences with **Next.js**, **TypeScript**, and **Tailwind CSS**
 - 🌐 **Home on the web:** [yukikaori.dev](https://yukikaori.dev)
-- ✉️ **Status:** Available for video editing, visual design, and frontend projects
+- ✉️ **Status:** Feeling lazy and don’t want to do anything at all.
 
 ---
 
